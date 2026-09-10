@@ -1,6 +1,4 @@
-
-
-# MATLAB temporary files
+# MATLAB temporary and backup files
 *.asv
 *.autosave
 *.m~
@@ -15,19 +13,10 @@ slprj/
 # Generated code/cache
 codegen/
 
+# Local Git backup folders
+.git_backup/
+**/.git_backup/
+
 # Windows
 Thumbs.db
 Desktop.ini
-
-Bitirme Projesi/.git_backup/
-
-# MATLAB / Simulink generated files
-*.asv
-*.autosave
-*.m~
-*.slxc
-slprj/
-*_ert_rtw/
-*_grt_rtw/
-*_rtw/
-codegen/
