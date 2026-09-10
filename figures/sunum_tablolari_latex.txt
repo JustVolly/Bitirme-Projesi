@@ -1,0 +1,78 @@
+% ======================================================
+% Normal Koşum Performans Tablosu
+% ======================================================
+
+\begin{table}[h]
+\centering
+\small
+\caption{Normal koşum performans değerleri}
+\begin{tabular}{lccc}
+\hline
+Kontrolcu & RMS\\_Hata\\_m & Maksimum\\_Asim\\_m & Yerlesme\\_Zamani\\_s \\
+\hline
+PID & 3.99 & 26.24 & 24.13 \\
+LQR & 3.787 & 26.24 & 22.55 \\
+SMC & 0.0702 & 0.7406 & 6.39 \\
+\hline
+\end{tabular}
+\end{table}
+
+
+% ======================================================
+% Rüzgarlı Koşum Performans Tablosu
+% ======================================================
+
+\begin{table}[h]
+\centering
+\small
+\caption{Rüzgar bozucusu altında performans değerleri}
+\begin{tabular}{lccc}
+\hline
+Kontrolcu & RMS\\_Hata\\_m & Maksimum\\_Sapma\\_m & Geri\\_Donus\\_Suresi\\_s \\
+\hline
+PID & 61.24 & 77.15 & 121.2 \\
+LQR & 3.789 & 0.4761 & 4.08 \\
+SMC & 0.07157 & 0.05194 & 0 \\
+\hline
+\end{tabular}
+\end{table}
+
+
+% ======================================================
+% Kontrol Girişleri Tablosu
+% ======================================================
+
+\begin{table}[h]
+\centering
+\small
+\caption{Kontrol girişleri karşılaştırması}
+\begin{tabular}{lccc}
+\hline
+Kontrolcu & RMS\\_U1 & RMS\\_Moment & Maksimum\\_U3 \\
+\hline
+PID & 9.228 & 0.4715 & 73.36 \\
+LQR & 9.184 & 0.4317 & 0.6 \\
+SMC & 9.176 & 0.9223 & 22.12 \\
+\hline
+\end{tabular}
+\end{table}
+
+
+% ======================================================
+% Robot Kol Etkisi Tablosu
+% ======================================================
+
+\begin{table}[h]
+\centering
+\small
+\caption{Robot kol etkisi karşılaştırması}
+\begin{tabular}{lcccc}
+\hline
+Kontrolcu & RMS\\_Uc\\_Eleman\\_Hatasi\\_m & Maks\\_Uc\\_Eleman\\_Hatasi\\_m & RMS\\_Kol\\_Acisi\\_Hatasi\\_rad & Maks\\_Kol\\_Acisi\\_Hatasi\\_rad \\
+\hline
+PID & 0.4227 & 0.4251 & 1.565 & 1.575 \\
+LQR & 0.4235 & 0.4243 & 1.568 & 1.571 \\
+SMC & 0.4218 & 0.4243 & 1.561 & 1.571 \\
+\hline
+\end{tabular}
+\end{table}

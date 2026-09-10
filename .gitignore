@@ -1,0 +1,21 @@
+
+Bitirme Projesi/
+
+# MATLAB temporary files
+*.asv
+*.autosave
+*.m~
+
+# Simulink generated/cache files
+slprj/
+*.slxc
+*_ert_rtw/
+*_grt_rtw/
+*_rtw/
+
+# Generated code/cache
+codegen/
+
+# Windows
+Thumbs.db
+Desktop.ini
