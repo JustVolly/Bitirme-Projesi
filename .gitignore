@@ -1,5 +1,4 @@
 
-Bitirme Projesi/
 
 # MATLAB temporary files
 *.asv
@@ -19,3 +18,16 @@ codegen/
 # Windows
 Thumbs.db
 Desktop.ini
+
+Bitirme Projesi/.git_backup/
+
+# MATLAB / Simulink generated files
+*.asv
+*.autosave
+*.m~
+*.slxc
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+*_rtw/
+codegen/
